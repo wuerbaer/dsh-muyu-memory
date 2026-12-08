@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Muyu memory",
+    "description": "Per-turn domain index injection plus whole-archive recall over 记忆/, 日记/ and 通用/. Local files only; no embeddings.",
+    "detail": "docs/DETAIL.md"
+  }
+}
