@@ -1,0 +1,32 @@
+{
+  "name": "dsh-muyu-memory",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "分域索引注入 + 全库 recall 的长期记忆插件：记忆按域分文件，每轮在预算内注入索引与规则，mem_recall 全库检索并带 文件:行号 证据",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "agent-memory",
+    "long-term-memory"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "ranking.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "README.md",
+    "icon.svg"
+  ]
+}
