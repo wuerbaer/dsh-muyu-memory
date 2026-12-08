@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "沐雨的记忆",
+    "description": "每轮注入分域索引，再用 mem_recall 在 记忆/、日记/、通用/ 里查原话。只读本地文件，不上向量。",
+    "detail": "docs/DETAIL.md"
+  }
+}
