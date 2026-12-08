@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Muyu memory">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#14324f"/>
+  <path d="M18 22c0-3 2-5 5-5h18c3 0 5 2 5 5v20c0 3-2 5-5 5H23c-3 0-5-2-5-5z" fill="#2f7fbf"/>
+  <path d="M24 26h16M24 33h16M24 40h10" stroke="#eaf6ff" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="46" cy="46" r="7" fill="#63c8ff"/>
+  <circle cx="46" cy="46" r="3" fill="#14324f"/>
+</svg>
