@@ -1,0 +1,11 @@
+- insert:
+    - id: muyu-memory
+      name: 'dsh-muyu-memory'
+      config:
+        # 记忆根目录默认是 ~/.dsh/muyu-memory，可用配置或环境变量 MUYU_MEMORY_HOME 覆盖
+        memoryDir: '记忆'
+        diaryDir: '日记'
+        commonsDir: '通用'
+        budgetBytes: 3600
+        recallHits: 3
+        cardInjection: 'system'
